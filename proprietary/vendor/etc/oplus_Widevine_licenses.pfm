@@ -5,45 +5,51 @@
     "1600"
   ],
   "licenseHardwareVersions": [
-    "0xA001"
+    "0xA008"
   ],
-  "licenseeName": "oem_51_prj_OppoWidevineSM8450",
+  "licensePKHashes": [
+    "0x0E754A9963F5ABE8CFEC201498A775AAD080F217B8E8ED70B210D0191C9485F2"
+  ],
+  "licenseeName": "oem_51_prj_OppoWidevine8475",
   "features": [
     "CPZ"
   ],
   "featureBundles": [
     "Widevine"
   ],
+  "INCLUDE_EXPIRATION_EXTENSION": 1,
   "licenseExpirationPerpetual": true,
-  "deviceFileName": "1600-1601-no-exp-2844071619.pfm",
-  "licenseSerial": "6c3a91c230a2efbcebeb94f80000017c2cccfc02"
+  "deviceFileName": "1600-1601-no-exp-2228262651.pfm",
+  "licenseSerial": "4113b37909dd5d13113ddfe9000001802db86f33"
 }
 
 -----BEGIN CERTIFICATE-----
-MIIEbTCCAyGgAwIBAgIUbDqRwjCi77zr65T4AAABfCzM/AIwQQYJKoZIhvcNAQEK
+MIIEsTCCA2WgAwIBAgIUQROzeQndXRMRPd/pAAABgC24bzMwQQYJKoZIhvcNAQEK
 MDSgDzANBglghkgBZQMEAgEFAKEcMBoGCSqGSIb3DQEBCDANBglghkgBZQMEAgEF
 AKIDAgEgMG8xJDAiBgNVBAoMG1F1YWxjb21tIFRlY2hub2xvZ2llcywgSW5jLjEq
 MCgGA1UECwwhUXVhbGNvbW0gQ3J5cHRvZ3JhcGhpYyBPcGVyYXRpb25zMRswGQYD
 VQQDDBJDSExTRSBTaWduaW5nIENlcnQwIBcNNzAwMTAxMDAwMDAxWhgPOTk5OTEy
-MzEyMzU5NTlaMHoxJjAkBgNVBAMMHW9lbV81MV9wcmpfT3Bwb1dpZGV2aW5lU004
-NDUwMSQwIgYDVQQKDBtRdWFsY29tbSBUZWNobm9sb2dpZXMsIEluYy4xKjAoBgNV
-BAsMIVF1YWxjb21tIENyeXB0b2dyYXBoaWMgT3BlcmF0aW9uczCCASAwCwYJKoZI
-hvcNAQEBA4IBDwAwggEKAoIBAQD/////////////////////////////////////
+MzEyMzU5NTlaMHgxJDAiBgNVBAMMG29lbV81MV9wcmpfT3Bwb1dpZGV2aW5lODQ3
+NTEkMCIGA1UECgwbUXVhbGNvbW0gVGVjaG5vbG9naWVzLCBJbmMuMSowKAYDVQQL
+DCFRdWFsY29tbSBDcnlwdG9ncmFwaGljIE9wZXJhdGlvbnMwggEgMAsGCSqGSIb3
+DQEBAQOCAQ8AMIIBCgKCAQEA////////////////////////////////////////
 ////////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////
-////////////////////////////////////////////////AgMBAAGjgY0wgYow
-HwYDVR0jBBgwFoAUhxTpNzJ+vbYo/DBqYCQQMNi9524wDAYDVR0TAQH/BAIwADAO
-BgNVHQ8BAf8EBAMCBaAwGQYJKwYBBAGLKQwBBAwAAAAAAAAGQQAABkAwFgYKKwYB
-BAGLKQsBAQQIAAAAAAAAAFEwFgYKKwYBBAGLKQsBAgQIAAAAAAAAoAEwQQYJKoZI
-hvcNAQEKMDSgDzANBglghkgBZQMEAgEFAKEcMBoGCSqGSIb3DQEBCDANBglghkgB
-ZQMEAgEFAKIDAgEgA4IBAQDS4Gt3MX/uZvkpBaG/2C5MGSDbFbHQEbOE/jYMfjZL
-tmva4jx+qGI0YFTE4cB3yfHPsP3K/FukzinrkykYh1mZuUj2bmWQKGCaBqwAX1xB
-eppSKYKGBt8wMoRkHdDfSEPoNAcZnKvUZLJSUyp1aIOiVHKJevTENkKwP4PPPG5g
-N1PRN4Q9M48jEA9qMqpdmfsQy4EKykriui9ypOLVT0/6Ggke8JviScYlaG2t1aNI
-4UGuxH9K5P/LbwixniM7xqYi00560YJ6p4ENEYPy6L5wSL1ywQ61kDe0bjLJBRAM
-djr86M4x5Hurq4h34s4Zt1Lf7/daz0dn6eva2P5+wfCd
+/////////////////////////////////////////////wIDAQABo4HTMIHQMB8G
+A1UdIwQYMBaAFIcU6Tcyfr22KPwwamAkEDDYveduMAwGA1UdEwEB/wQCMAAwDgYD
+VR0PAQH/BAQDAgWgMBkGCSsGAQQBiykMAQQMAAAAAAAABkEAAAZAMBYGCisGAQQB
+iykLAQEECAAAAAAAAABRMBYGCisGAQQBiykLAQIECAAAAAAAAKAIMC0GCSsGAQQB
+iykMBQQgDnVKmWP1q+jP7CAUmKd1qtCA8he46O1wshDQGRyUhfIwFQYJKwYBBAGL
+KQwJBAgAAAAAYlmHRzBBBgkqhkiG9w0BAQowNKAPMA0GCWCGSAFlAwQCAQUAoRww
+GgYJKoZIhvcNAQEIMA0GCWCGSAFlAwQCAQUAogMCASADggEBAGMZ77wB0vXHm+GX
+jiMe7E8I2o6t/4AANqLLXPMk9guNZMLWdp0dQSLWUMhFHGERRvPnolLGZlBrKnwU
+/IumSSSYC2kNggmREdCrsb8p1x5yxyvV1L3KhXWEquhJhzTeZihF3e4Ci/WaZgas
+qBfs5FGgMnG1x/1TmlMYO1S8q1OSJV2WI5Pc6tacsoHpaC1G4TnDGwYiwi/FUmYu
+IqRRo8uTt8X5Lb3lIaLixBeCN+8blZpFAm4o/vx3hPqknbZss9n94qFjEUMchP3B
+XVsLL90hAIPhKBCBbnz1EiS9kEIwZLaCzJ9450BT1ZSjbmXGrsBhjuVa6hDP/7lm
+sdYBdCM=
 -----END CERTIFICATE-----
 
 
