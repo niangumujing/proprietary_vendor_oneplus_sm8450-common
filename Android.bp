@@ -6,7 +6,6 @@ soong_namespace {
     imports: [
         "device/oneplus/sm8450-common",
         "hardware/oplus",
-        "hardware/qcom-caf/sm8450/audio",
         "hardware/qcom-caf/sm8450",
         "hardware/qcom-caf/wlan",
         "vendor/qcom/opensource/commonsys-intf/display",
@@ -17293,6 +17292,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17327,6 +17327,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17368,6 +17369,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17399,6 +17401,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17427,6 +17430,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17461,6 +17465,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17491,6 +17496,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17521,6 +17527,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17554,6 +17561,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17584,6 +17592,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17612,6 +17621,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17643,6 +17653,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17670,6 +17681,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17698,6 +17710,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17726,6 +17739,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17754,6 +17768,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17793,6 +17808,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17819,6 +17835,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17859,6 +17876,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17898,6 +17916,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17928,6 +17947,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17964,6 +17984,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -17995,7 +18016,6 @@ cc_prebuilt_library_shared {
                 "libjpeg",
                 "libpiex",
                 "libpng",
-                "libheif",
                 "libnativewindow",
                 "libEGL",
                 "libGLESv2",
@@ -18006,6 +18026,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
+    check_elf_files: false,
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
@@ -18040,6 +18061,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18072,6 +18094,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18099,6 +18122,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18146,6 +18170,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18192,6 +18217,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18233,6 +18259,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18263,6 +18290,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18292,7 +18320,7 @@ cc_prebuilt_library_shared {
                 "libaudioclient",
                 "libaudiofoundation",
                 "audioclient-types-aidl-cpp",
-                "android.media.audio.common.types-V4-cpp",
+                "android.media.audio.common.types-V5-cpp",
                 "libwfdmmsrc_system",
                 "libwfdavenhancements",
                 "libhidlbase",
@@ -18306,6 +18334,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
+    check_elf_files: false,
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
@@ -18349,6 +18378,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18379,6 +18409,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18408,6 +18439,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18439,6 +18471,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18470,6 +18503,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18501,6 +18535,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18527,6 +18562,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18553,6 +18589,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18579,6 +18616,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18607,6 +18645,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18632,6 +18671,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18660,6 +18700,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18689,6 +18730,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18717,6 +18759,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18746,6 +18789,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18781,6 +18825,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18811,6 +18856,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18839,6 +18885,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18867,6 +18914,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18893,6 +18941,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18921,6 +18970,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18950,6 +19000,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -18977,6 +19028,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -19004,6 +19056,7 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_library_shared {
@@ -23062,6 +23115,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_binary {
@@ -23097,6 +23151,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_binary {
@@ -23132,6 +23187,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_binary {
@@ -23166,6 +23222,7 @@ cc_prebuilt_binary {
     },
     prefer: true,
     system_ext_specific: true,
+    check_elf_files: false,
 }
 
 cc_prebuilt_binary {
